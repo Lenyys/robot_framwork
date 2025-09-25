@@ -7,9 +7,8 @@ This skript contains automated tests for verifying some functionalities of a web
 2. Registration form validation: Submits an empty registration form and checks that proper error messages are displayed.
 
 
-## prereguisites
+## Prereguisites
 - Python 3.13
-- Robot Framework
 
 ## Getting started
 - clone the repository
@@ -34,3 +33,4 @@ Expected output: Framework 7.3.2 (Python 3.x.y)
 robot MyFirstTest.robot 
 ```
 - The results will be displayed in the terminal.
+
